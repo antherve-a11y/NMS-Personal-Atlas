@@ -1,4 +1,7 @@
 # NMS Personal Atlas — published ZIP checksums
+# Latest public archive — V12.8.4 (December 3, 2026)
+b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6 NMS_Personal_Atlas_V12.8.4.zip
+# NMS Personal Atlas — published ZIP checksums
 # Latest public archive — V12.7.257 (November 24, 2026)
 b830aab0da0a442431dfe15da1f2fc0a61f5384e5240878550f1a941d48bf180  NMS_Personal_Atlas_V12.7.257.zip
 
