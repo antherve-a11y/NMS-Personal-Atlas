@@ -1,3 +1,73 @@
+# Security Policy — NMS Personal Atlas
+
+**Current documented release: V12.8.4 (3 December 2026)**
+
+NMS Personal Atlas is an independent Windows application. Its public release archives are distributed **without a publisher code-signing certificate**; users should check the download source, file integrity and antivirus findings before running them.
+
+## Supported versions and scope
+
+| Version | Security guidance |
+| --- | --- |
+| **V12.8.4** | Current documented full standalone release; prefer this version when upgrading. |
+| **V12.7.257 and earlier** | Historical releases; use the relevant per-file checksums and scan reports, not the V12.8.4 result. |
+
+This repository documents the Windows companion app. The separate experimental **in-game Atlas mod / native DLL** is **not** the V12.8.4 archive and is not covered by its scan result.
+
+## VirusTotal — V12.8.4
+
+- **Scan shown on:** 3 December 2026
+- **Result:** **0/49** security engines flagged this ZIP
+- **Archive:** `NMS_Personal_Atlas_V12.8.4_AUTONOME_COMPLET_FR_EN_DE.zip`
+- **SHA-256:** `b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6`
+- **Report:** https://www.virustotal.com/gui/file/b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6/detection
+
+**Interpretation:** This is the result for the **specific archive identified by the SHA-256 hash**, not a blanket statement about every executable, script or later build. VirusTotal's lack of detections is **not** a security audit or an absolute guarantee that the application is safe.
+
+For historical context, the V12.7.241 GUI launcher had a **6/71** VirusTotal detection report. That earlier result and the V12.8.4 ZIP result refer to **different files** and cannot be substituted for each other.
+
+## Application behavior and privacy
+
+- **No game-save modification:** Atlas is designed to read supported No Man's Sky saves, not write back to the original game SAVE files.
+- **Local interface:** The Streamlit application runs in the browser over a loopback address, normally `127.0.0.1:8532`. Do not intentionally expose this development-style interface to untrusted networks.
+- **Local Atlas history:** The `NMSFaunaAnalyzerData` directory contains player-owned Atlas information and is kept **outside** the distributed release archive. Back it up before replacing a version. Do not include it in public bug reports without inspection.
+- **Bundled runtime:** V12.8.4 includes Python and required libraries, so a separate Python setup and dependency download are not part of the documented normal installation procedure.
+- **Local files and cache:** Atlas may create and update its own profile history, derived analysis caches, logs and temporary runtime files. Invalidating derived caches does not mean deleting the original NMS saves.
+- **Advanced diagnostics:** Older technical builds documented optional process-memory probing in certain modules. This is distinct from the **SAVE-based Cosmos and Xeno features** described for V12.8.4. Do not assume that optional experimental tools have the same behavior as ordinary SAVE analysis; examine the specific scripts or binaries if using them.
+- **Windows distribution:** The documented V12.8.4 launcher is `LANCER_ATLAS.cmd`; the older Go GUI installer/uninstaller described in historical security notes is not the launcher used in these installation instructions.
+
+## Verify the ZIP before extracting
+
+In Windows PowerShell, from the folder containing the downloaded release asset:
+
+```powershell
+Get-FileHash -Algorithm SHA256 ".\NMS_Personal_Atlas_V12.8.4_AUTONOME_COMPLET_FR_EN_DE.zip"
+```
+
+The SHA-256 value must be exactly:
+
+```text
+b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6
+```
+
+Check the [repository checksum list](SHA256SUMS.txt) and compare the file name as well as the hash. If either differs, **do not run the archive until you understand the discrepancy**.
+
+## Antivirus warnings
+
+**Do not disable antivirus protection** or add broad security exclusions just to start Atlas. If Windows Defender or another product reports a problem, retain the exact SHA-256, detection name, engine name, Atlas version and the affected file path; send those details to the maintainer for investigation. Review all downloaded software independently.
+
+## Reporting a vulnerability
+
+Please avoid disclosing security-sensitive information in a public GitHub issue. If available, use the repository's **private vulnerability reporting** feature under the **Security** tab. Otherwise, first establish a private reporting channel with the maintainer through the repository's published contact options; do not post exploit details or personal saves publicly.
+
+Helpful report contents: affected version, filename and SHA-256, Windows version, reproducible steps, impact, antivirus product and detection label, and a minimal redacted log where possible.
+
+## Testing limits
+
+The V12.8.4 packaging QA recorded **ZIP CRC integrity checks** and automated source-level checks, including Cosmos R7.105 tests. Those checks are distinct from a full third-party security audit. An end-to-end graphical Windows execution against the player's actual `.hg` files was **not certified** by that recorded automated test run.
+
+NMS Personal Atlas is **not affiliated with or endorsed by Hello Games**.
+
+
 # Security and Antivirus Transparency
 
 **Project:** NMS Personal Atlas  
