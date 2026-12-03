@@ -1,3 +1,91 @@
+# 🚀 NMS Personal Atlas
+
+### Explore • Scan • Identify
+
+**Your personal universe, organized.**
+
+NMS Personal Atlas is a **free, independent Windows companion application** for *No Man's Sky*. It analyzes compatible game-save files to help you explore discoveries, understand ships and companions, review equipment, manage infrastructure and study galactic trading opportunities.
+
+**Read-only by design:** Atlas does not alter your original No Man's Sky saves. Its own discovery history, notes and settings are kept separately.
+
+> **Latest standalone release: V12.8.4** · Windows 10/11 x64 · Français / English / Deutsch
+>
+> [Download the latest release](https://github.com/antherve-a11y/NMS-Personal-Atlas/releases) · [Security policy](SECURITY.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## 🌌 Main features
+
+| Area | Features |
+| --- | --- |
+| **Galactic Atlas** | Star systems, planets, discoveries, biomes, resources and exploration progression. |
+| **Galaxy & planets** | Interactive galactic maps, visited systems, bases, stations and 3D planetary visualizations. |
+| **Species & history** | Fauna, flora and minerals; historical discovery records retained separately from the latest SAVE. |
+| **Companions / Xeno** | Companion traits, genetics, abilities and reconstructed damage, shield and protection previews, with explicit uncertainty markers. |
+| **Fleet & equipment** | Starships, frigates, squadrons, Corvettes, multitools, exosuit technologies, layouts and supported optimizations. |
+| **Infrastructure** | Bases, extractors, silos, storage and production networks. |
+| **Galactic trade** | Supported price calculations, market comparisons and trading opportunities. |
+| **Space POIs / Cosmos** | Space POI catalogue, personal observations, historical evidence and **per-system tracking**, without fabricated totals. |
+| **Multi-Atlas** | Choose and follow compatible save slots; keep player-owned observations organized by profile and save context. |
+| **Localization** | French, English and German interface. |
+
+## ✨ V12.8.4 — changes since V12.7.257
+
+- **Xeno:** improved reconstruction of companion damage, shielding and protection; corrected `^MOVE_ID` mapping; on-demand recalculation and clearer diagnostics for unavailable inputs. On a reference SAVE, 103 of 125 abilities showed numeric results; this is **not** universal, in-game-exact coverage.
+- **Space POIs:** dedicated **Systems → Space POIs** tab; streamlined 3 × 3 Atlas navigation; **43** icon-equipped, localized POI categories.
+- **Cosmos history:** per-system native state and cumulative observation counts, automatically archived when a new valid game save is analyzed; profile/slot/context isolation and cautious deduplication.
+- **More reliable UI:** fixes for mixed-type PyArrow tables, Streamlit sizing deprecations and stale derived-analysis caches. Persistent personal data is preserved.
+- **Complete distribution:** embedded Python, Streamlit, application code, dependencies, illustrations and FR/EN/DE resources.
+
+**Important distinction:** native `Discovered` / `Completed` flags are not automatically proof of a player's visits. The actual generated number of POIs and a system's completion percentage remain unknown unless supported by evidence. Conditional Xeno calculations are marked `≈`.
+
+Read the complete [V12.8.4 release notes](https://github.com/antherve-a11y/NMS-Personal-Atlas/releases).
+
+## 💻 Installation
+
+**Requirements:** Windows 10 or 11, 64-bit. A supported local No Man's Sky save installation. No separate Python installation is required.
+
+1. Download `NMS_Personal_Atlas_V12.8.4_AUTONOME_COMPLET_FR_EN_DE.zip` from [Releases](https://github.com/antherve-a11y/NMS-Personal-Atlas/releases).
+2. Extract **all** files into a new, writable folder.
+3. Open `NMS Personal Atlas` and run **`LANCER_ATLAS.cmd`**.
+4. Select the desired Multi-Atlas save slot. The Streamlit interface opens in your browser, normally at **http://127.0.0.1:8532**.
+
+**Upgrading?** Back up the existing `NMSFaunaAnalyzerData` directory and your old Atlas folder before extracting the new release. **Do not delete `NMSFaunaAnalyzerData`**: it stores your personal Atlas history and is not included in the release archive. Use a fresh program folder instead of overwriting old application files.
+
+## 🛡️ Download integrity and security
+
+The complete V12.8.4 ZIP was reported by **VirusTotal as 0/49 detections on 3 December 2026**. This finding applies only to the exact archive below and is not a guarantee of security.
+
+**SHA-256** (`NMS_Personal_Atlas_V12.8.4_AUTONOME_COMPLET_FR_EN_DE.zip`):
+
+```text
+b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6
+```
+
+[VirusTotal results](https://www.virustotal.com/gui/file/b3f5de4f68ab606d4fbd36a85a65d341355641b2c9a3254d22ba633d7898bdf6/detection) · [SECURITY.md](SECURITY.md) · [SHA256SUMS.txt](SHA256SUMS.txt)
+
+Verify the downloaded ZIP using PowerShell:
+
+```powershell
+Get-FileHash -Algorithm SHA256 ".\NMS_Personal_Atlas_V12.8.4_AUTONOME_COMPLET_FR_EN_DE.zip"
+```
+
+The resulting hash should match the value above **exactly**. Do not disable your antivirus to run Atlas; report any new alert with the file hash and vendor name.
+
+## 📚 Guides and project documentation
+
+- [Complete illustrated user guide — English](NMS_Personal_Atlas_Complete_Illustrated_User_Guide_EN_2026.pdf)
+- [Guide utilisateur illustré complet — Français](NMS_Personal_Atlas_Guide_Utilisateur_Illustre_Complet_FR_2026.pdf)
+- [Technical architecture overview — English](NMS_Personal_Atlas-Technical_Architecture_Overview_EN.pdf)
+- [Présentation de l'architecture technique — Français](NMS_Personal_Atlas-Technical_Architecture_Overview_FR.pdf)
+
+## ❤️ Feedback and credits
+
+Bug reports, reproducible diagnostics, ideas and constructive feedback are welcome in the repository [Issues](https://github.com/antherve-a11y/NMS-Personal-Atlas/issues). Avoid sharing personal save files or information publicly unless you have reviewed what they contain.
+
+Thank you to **Drekwaris, NaloMeli, Nyrdin, mariusv-github**, the creator's brother and the wider No Man's Sky community for their help and encouragement.
+
+NMS Personal Atlas is an independent community project built with significant AI assistance, guided by the creator's research, reverse engineering and real-world testing. **Not affiliated with or endorsed by Hello Games.**
+
+
 # NMS Personal Atlas
 
 ### Explore â€¢ Scan â€¢ Identify
