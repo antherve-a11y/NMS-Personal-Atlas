@@ -57,7 +57,7 @@ Windows 10/11, 64-bit. No separate Python installation is required.
 1. Download the complete V12.8.23 ZIP from this GitHub Release.
 2. Back up your existing Atlas installation, `NMSFaunaAnalyzerData` and any isolated Multi-Atlas profile data.
 3. Extract the entire archive into a new writable folder outside the game installation.
-4. Open the NMS Personal Atlas folder and run `LANCER_ATLAS.cmd`. Keep the console open while using Atlas.
+4. Open the NMS Personal Atlas folder and run `LAUNCH_ATLAS.cmd`. Keep the console open while using Atlas.
 5. Select your Multi-Atlas save slot and check your retained discovery history before removing your old installation.
 
 Atlas opens locally in your browser, normally at http://127.0.0.1:8532. Do not delete your personal data directory. The supplied integrity and offline-runtime verification scripts can help diagnose installation problems.
