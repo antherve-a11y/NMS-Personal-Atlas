@@ -1,4 +1,88 @@
 # 🚀 NMS Personal Atlas
+### Explore • Scan • Identify
+
+**Your personal universe, organized.**
+
+A free, unofficial Windows companion for No Man's Sky, built to turn compatible game saves into a persistent personal exploration atlas. Atlas is designed to leave original game saves unchanged while maintaining its own local history and settings.
+
+**Latest release: V12.8.23 — December 15, 2026** · Windows 10/11 x64 · Français / English / Deutsch
+
+[Download the latest release](https://github.com/antherve-a11y/NMS-Personal-Atlas/releases/latest) · [Security policy](SECURITY.md) · [Checksums](SHA256SUMS.txt)
+
+## Main features
+
+| Module | What you can explore |
+| --- | --- |
+| Atlas & planets | Galaxies, star systems, planets, biomes, resources, maps and 3D planet visualizations |
+| Discoveries | Fauna, flora, minerals and retained exploration history |
+| Cosmos | Space POIs, personal discovery gallery, supported native types and system-level tracking |
+| Settlements | Settlement statistics, building cards, class filters and supported building contribution comparisons |
+| Companions / Xeno | Traits, genetics, abilities, damage, shields and protection previews |
+| Fleet & equipment | Ships, frigates, squadrons, corvettes, multitools, exosuit and exocraft analysis |
+| Infrastructure | Bases, extractors, silos, storage and production networks |
+| Trade | Supported market calculations and trading comparisons |
+| Explorer | Progress, milestones and personal statistics |
+| Multi-Atlas / Live Sync | Profile-specific save tracking and persistent discovery history |
+
+## What's new since V12.8.4
+
+- **Cosmos:** expanded evidence-based classification, personal gallery, safer deduplication and streamlined views without research-only panels.
+- **Settlements:** detailed building gallery, class badges and filters, building comparisons and qualified contributions.
+- **Live Sync:** ordered stable-save capture and lightweight processing of history updates.
+- **Planetary discoveries:** retained historical counts are not replaced with zero merely because records are missing from the latest save.
+- **Companions:** consistent grade badges; existing Xeno analysis remains available.
+- **Distribution:** complete portable Windows archive with embedded Python, resources and FR/EN/DE interface support.
+
+Unknown totals, conditional calculations and unsupported identifiers are not presented as proven facts. A map-visible POI or native discovery flag alone is not proof of a player's personal visit.
+
+## Installation and upgrades
+
+1. Download `NMS_Personal_Atlas_V12.8.23.zip` from Releases.
+2. Back up `NMSFaunaAnalyzerData`, isolated Multi-Atlas profiles and the old installation if upgrading.
+3. Extract everything to a fresh writable folder outside the game installation.
+4. Run `LANCER_ATLAS.cmd`, keep the console open and select your save slot.
+
+The local interface normally opens at http://127.0.0.1:8532. Do not remove personal data when upgrading. Python and dependencies are included.
+
+## Download integrity and security
+
+Reported VirusTotal result for the V12.8.23 release ZIP on December 15, 2026: **0/47 detections**. This applies only to the matching archive and does not guarantee safety.
+
+```powershell
+Get-FileHash -Algorithm SHA256 ".\NMS_Personal_Atlas_V12.8.23.zip"
+```
+
+Expected SHA-256:
+
+```text
+b7e10a610a1c16cc434f533fbfc993f6b08de752804bd238ac7953ff5cf4b0a6
+```
+
+[VirusTotal report](https://www.virustotal.com/gui/file/b7e10a610a1c16cc434f533fbfc993f6b08de752804bd238ac7953ff5cf4b0a6/detection)
+
+Atlas uses local save analysis and, for certain functions such as Cosmos synchronization and equipment diagnostics, read-only process-memory access. See [SECURITY.md](SECURITY.md) for scope, optional network actions and verification limits. Never disable antivirus protection to run Atlas.
+
+## Documentation
+
+The existing illustrated guides and architecture documents are historical references; they may not yet show the new Cosmos and settlement interfaces.
+
+- [Illustrated user guide — English](NMS_Personal_Atlas_Complete_Illustrated_User_Guide_EN_2026.pdf)
+- [Illustrated user guide — French](NMS_Personal_Atlas_Guide_Utilisateur_Illustre_Complet_FR_2026.pdf)
+- [Technical architecture — English](NMS_Personal_Atlas-Technical_Architecture_Overview_EN.pdf)
+- [Technical architecture — French](NMS_Personal_Atlas-Technical_Architecture_Overview_FR.pdf)
+
+See the bundled licence, third-party notices and visual provenance documents for terms and attribution. Third-party redistribution permissions have not all been verified. This is a freeware project; availability of source files does not establish an open-source licence for all contents.
+
+## Feedback and credits
+
+[Report non-sensitive bugs or suggest improvements](https://github.com/antherve-a11y/NMS-Personal-Atlas/issues). Do not publish private saves or unredacted logs. Security concerns should be reported privately as described in SECURITY.md.
+
+Thanks to Drekwaris, NaloMeli, Nyrdin, mariusv-github, the creator's brother and all Travelers who test and support the project.
+
+Developed with significant AI assistance, technical research and player feedback. Not affiliated with or endorsed by Hello Games.
+
+
+# 🚀 NMS Personal Atlas
 
 ### Explore • Scan • Identify
 
