@@ -1,3 +1,63 @@
+# Security and Antivirus Transparency — NMS Personal Atlas
+
+**Current documented release: V12.8.23 — December 15, 2026**
+
+## Scope and support
+
+This policy covers the standalone Windows companion, not the separate experimental in-game Atlas mod or native DLL. Security fixes are best-effort; historical releases may not receive backports. The distribution is not publisher code-signed.
+
+## Exact archive identity
+
+- File: `NMS_Personal_Atlas_V12.8.23.zip`
+- Reported scan date: December 15, 2026
+- Reported VirusTotal result: **0/47 detections**
+- SHA-256: `b7e10a610a1c16cc434f533fbfc993f6b08de752804bd238ac7953ff5cf4b0a6`
+- [VirusTotal detection report](https://www.virustotal.com/gui/file/b7e10a610a1c16cc434f533fbfc993f6b08de752804bd238ac7953ff5cf4b0a6/detection)
+
+Only the byte-identical archive is covered by this reported result. Some engines timed out or could not analyze the format. A zero-detection report is not a comprehensive security audit, certification of every contained file, or guarantee that antivirus or SmartScreen will accept the software.
+
+Verify the downloaded ZIP before extraction:
+
+```powershell
+Get-FileHash -Algorithm SHA256 ".\NMS_Personal_Atlas_V12.8.23.zip"
+```
+
+Compare the complete result to [SHA256SUMS.txt](SHA256SUMS.txt). If it differs, do not assume the scan applies. Do not disable antivirus, SmartScreen or add broad exclusions to run Atlas.
+
+## Runtime, data and privacy
+
+- Atlas is designed to read compatible original No Man's Sky save files without writing to them. It writes its own databases, configuration, history, queues, caches and logs.
+- The bundled runtime runs locally and the browser UI normally listens on `127.0.0.1:8532`. Do not expose it to untrusted networks. Normal startup uses bundled Python and libraries; administrator access is not normally required.
+- Personal history is kept separately in Atlas data directories, including `NMSFaunaAnalyzerData` and isolated Multi-Atlas profiles. Back them up before upgrading. Inspect and redact diagnostic exports before sharing.
+- Cosmos synchronization can perform automatic read-only inspection of a running NMS process; certain optional equipment diagnostics also use read-only Windows memory APIs. This may trigger security heuristics. The presence of read-only access does not independently certify all runtime behavior.
+- Normal operation is local. Optional user-triggered JSON key repair, support links and external resources can involve network requests. Loopback operation and disabled usage statistics do not prove the absence of all network traffic.
+- `VERIFIER_INTEGRITE_ATLAS.cmd` checks the distributed manifest, and `VERIFIER_ATLAS_HORS_LIGNE.cmd` checks the bundled runtime. Save and network audit scripts are diagnostic aids, not comprehensive security certifications.
+
+## Historical security evidence
+
+| Release/file | Previously reported detection result |
+| --- | --- |
+| V12.8.4 ZIP | 0/49 — December 3, 2026 |
+| V12.7.257 ZIP | 0/47 — November 24, 2026 |
+| V12.7.255 ZIP | 0/53 — November 22, 2026 |
+| V12.7.250 ZIP | 0/51 — November 21, 2026 |
+| Historical V12.7.241 GUI launcher | 6/71; see [historical static audit](STATIC_AUDIT_V12.7.241.md) |
+
+These results refer to different files and cannot be transferred to other versions. Historical launcher heuristic and sandbox findings are not claimed to have been disproven by a clean scan of a later ZIP. The old Go launcher and uninstaller are distinct from the current CMD-based installation workflow.
+
+## Verification limits and third-party rights
+
+Static inspection and archive integrity checks cannot certify every runtime behavior, dependency or Windows configuration. The public review materials are not necessarily reproducible builds of the exact ZIP. No universal calculation accuracy, save compatibility or network-behavior guarantee is made. Some game-derived data and assets still require redistribution-rights and provenance review; see the bundled licence, credits, third-party notices and provenance files.
+
+## Report security concerns privately
+
+Security contact: `personnalatlas@gmail.com`.
+
+Provide the release version, filename and SHA-256, Windows/game platform, reproducible steps, expected and observed behavior, impact, relevant antivirus vendor/detection and sanitized logs. Use private reporting rather than posting exploit details or personal saves publicly. For non-sensitive bugs, use the public GitHub Issues tracker. Do not perform destructive tests on other users' systems. No fixed response time is guaranteed.
+
+NMS Personal Atlas is independent and is not affiliated with or endorsed by Hello Games.
+
+
 # Security Policy — NMS Personal Atlas
 
 **Current documented release: V12.8.4 (3 December 2026)**
